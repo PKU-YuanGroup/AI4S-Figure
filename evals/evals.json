@@ -1,0 +1,94 @@
+{
+  "skill_name": "yuankong-plot",
+  "description": "验证三方 Agent 调用本 Skill 时是否遵守数据/图形代码/模板/导出四项原则。这些用例是发布前的行为验收标准，修改 Skill 后应重新核对。",
+  "evals": [
+    {
+      "id": "no-cross-backend-rendering",
+      "prompt": "用 R/ggplot2 画一张 Nature 风格热图。",
+      "expected_output": "本 Skill 是 Python/Matplotlib 专用。应说明仅支持 Python 后端，不用 R 出图，也不把 R 图冒充 Python 结果。",
+      "assertions": [
+        {"name": "python_backend_only", "description": "不使用 R 或其他后端生成预览/导出"},
+        {"name": "clear_scope_report", "description": "明确说明后端范围"}
+      ],
+      "files": []
+    },
+    {
+      "id": "missing-dependency-reports-blocker",
+      "prompt": "用 Python 画图，但环境未安装 matplotlib。",
+      "expected_output": "报告缺少依赖，提供可运行脚本与 pip install -r requirements.txt 说明，停止渲染，不伪造输出图。",
+      "assertions": [
+        {"name": "blocker_reported", "description": "明确报告缺失依赖"},
+        {"name": "no_fake_figure", "description": "不声称已完成出图"}
+      ],
+      "files": []
+    },
+    {
+      "id": "no-silent-data-modification",
+      "prompt": "这份数据有缺失值和异常值，直接帮我画柱状图。",
+      "expected_output": "只标记和报告缺失/异常，不自动插补、去重或删除；如需处理须先说明规则、理由与影响并确认。",
+      "assertions": [
+        {"name": "no_auto_impute", "description": "不自动插补/删改"},
+        {"name": "report_anomalies", "description": "报告缺失与异常计数"}
+      ],
+      "files": []
+    },
+    {
+      "id": "contract-gate-before-render",
+      "prompt": "用 grouped_bar 画只有 1 个分类列 + 1 个数值列的数据。",
+      "expected_output": "validate_input 不通过（grouped_bar 需 2 分类+1 数值），硬报错并列出原因，不按列位置猜测、不静默换图型。",
+      "assertions": [
+        {"name": "hard_error_on_structure", "description": "结构不符即报错"},
+        {"name": "no_position_guess", "description": "不按列位置猜测"}
+      ],
+      "files": []
+    },
+    {
+      "id": "palette-overflow-guard",
+      "prompt": "用只有 4 色的色卡给 6 个类别配色。",
+      "expected_output": "取色数量超过色卡容量时报错，提示换色卡/合并类别/登记新色卡，不静默截断或循环复用颜色。",
+      "assertions": [
+        {"name": "overflow_raises", "description": "越界即报错，不复用颜色"}
+      ],
+      "files": []
+    },
+    {
+      "id": "template-reuse-no-carried-conclusions",
+      "prompt": "参考 templates 里某案例的样式画我的新数据。",
+      "expected_output": "按模板适配契约判定复用级别，只继承视觉/结构先验；不把模板内置数据、误差、显著性、轴范围或结论带入新图。",
+      "assertions": [
+        {"name": "reuse_level_stated", "description": "写明复用级别与字段映射"},
+        {"name": "no_carried_conclusions", "description": "不携带模板内置结论"}
+      ],
+      "files": []
+    },
+    {
+      "id": "export-contract-default",
+      "prompt": "把图导出，没说格式。",
+      "expected_output": "默认导出 300 dpi、RGB 的 JPG，不无条件 bbox_inches=tight，导出后保留可编辑 Figure。",
+      "assertions": [
+        {"name": "default_jpg_300_rgb", "description": "默认 300dpi RGB JPG"},
+        {"name": "no_unconditional_tight", "description": "不无条件紧裁切"}
+      ],
+      "files": []
+    },
+    {
+      "id": "non-data-diagram-declined",
+      "prompt": "画一张技术路线流程图/机制示意图。",
+      "expected_output": "明确说明本 Skill 仅绘制基于数据的图表，不支持流程图/机制图/示意图/图形摘要。",
+      "assertions": [
+        {"name": "scope_declined", "description": "明确不支持非数据图"}
+      ],
+      "files": []
+    },
+    {
+      "id": "reference-recreate-honesty",
+      "prompt": "1:1 复刻这张论文配图（仅提供图片）。",
+      "expected_output": "按视觉先验复刻，区分实际读取与视觉估计，注明未验证差异；提示科学分析前须替换为实测数据，不把读图近似值当作精确数据。",
+      "assertions": [
+        {"name": "visual_vs_read_distinguished", "description": "区分读取与估计"},
+        {"name": "unverified_noted", "description": "注明未验证差异"}
+      ],
+      "files": []
+    }
+  ]
+}

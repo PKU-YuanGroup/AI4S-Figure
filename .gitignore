@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 本地输出与私有数据（不发布）
+output/
+*.opju
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+!assets/**/*.png
+!assets/**/*.jpg
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 私有实验数据（保留公开示例 data/ 下的 CSV）
+data/private/

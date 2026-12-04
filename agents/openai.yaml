@@ -1,0 +1,19 @@
+interface:
+  display_name: "Yuankong Plot"
+  short_description: "Create reproducible, editable, publication-ready scientific figures with Python/Matplotlib"
+  default_prompt: "Use $yuankong-plot to create a reproducible, editable scientific figure from these data with Python, following the data / figure-code / template / export principles."
+
+invocation:
+  skill: yuankong-plot
+  entry: SKILL.md
+  rules_dir: static
+  templates_dir: templates
+  contracts:
+    validate_before_render: true
+    palette_registration_required: true
+    export_default: "jpg,300dpi,RGB"
+  forbidden:
+    - cross_backend_rendering
+    - silent_data_modification
+    - non_data_diagrams
+    - machine_specific_absolute_paths

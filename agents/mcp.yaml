@@ -1,0 +1,32 @@
+# MCP (Model Context Protocol) 接入声明
+# 供支持 MCP 的三方 Agent 平台读取，描述 Skill 的能力与约束。
+name: yuankong-plot
+version: "0.1.0"
+description: >
+  Python 原生科研绘图。基于 Matplotlib 交付可复现代码、可编辑 Figure 与
+  300dpi RGB JPG 导出。遵循数据/图形代码/模板/导出四项原则。
+runtime:
+  language: python
+  requires: ">=3.10"
+  dependencies_file: requirements.txt
+capabilities:
+  - chart_from_table          # 从 CSV/Excel 生成科研图
+  - recreate_reference_figure # 参考图复刻（视觉先验，注明未验证差异）
+  - list_templates            # 列出 templates/ 单脚本案例
+  - validate_input            # 输入契约校验（chart_selector）
+resources:
+  entry: SKILL.md
+  core_rules:
+    - static/core/data_contract.md
+    - static/core/template_reuse.md
+    - static/core/export_contract.md
+  fragments:
+    - static/fragments/plot_flow.md
+    - static/fragments/error_messages.md
+constraints:
+  backend: python-matplotlib-only
+  no_cross_backend_rendering: true
+  no_silent_data_modification: true
+  non_data_diagrams: unsupported
+  export_default: "jpg,300dpi,RGB"
+evaluation: evals/evals.json
