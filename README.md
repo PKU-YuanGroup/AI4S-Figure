@@ -29,12 +29,12 @@
 > [!TIP]
 > 把这句话发给 Codex、Claude Code 或其他支持 Skill 的 Agent：
 >
-> 「请从 https://github.com/jiangdecheng/AI4S-Figure/ 安装 ai4science-figure Skill，按照 SKILL.md 盘点我的数据并选择合适图型，生成可复现的 Python 脚本和论文级图件。」
+> 「请从 https://github.com/PKU-YuanGroup/AI4S-Figure/ 安装 ai4science-figure Skill，按照 SKILL.md 盘点我的数据并选择合适图型，生成可复现的 Python 脚本和论文级图件。」
 
 也可以从命令行添加 Skill：
 
 ```sh
-npx skills add jiangdecheng/AI4S-Figure --skill ai4science-figure
+npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4science-figure
 ```
 
 | 🔌 一句话接入 | 📦 开箱即用 | 📊 真实数据图 | ✅ 契约守门 |
@@ -115,10 +115,10 @@ npx skills add jiangdecheng/AI4S-Figure --skill ai4science-figure
 在科研项目目录中运行：
 
 ```sh
-npx skills add jiangdecheng/AI4S-Figure --skill ai4science-figure
+npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4science-figure
 ```
 
-[Skills CLI](https://github.com/vercel-labs/skills) 需要 Node.js 22.20 或更新版本；这一步只添加 Agent 操作指南，绘图依赖需单独安装。
+[Skills CLI](https://github.com/vercel-labs/skills) 需要 Node.js 22.20 或更新版本；这一步只添加 Agent 操作指南，绘图依赖需单独安装。该仓库为私有仓库，安装前需在环境中配置具备访问权限的 GitHub 凭据（如已登录的 Git 凭据或 `GITHUB_TOKEN`）。
 
 使用 uv 管理环境（推荐）：
 
