@@ -15,13 +15,6 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
-<p align="center">
-  <a href="assets/demo/overview.mp4">
-    <img src="assets/demo/overview-poster.jpg" alt="AI4S-Figure 演示视频" width="72%">
-  </a>
-  <br><sub>▶ 演示视频：说出需求，自动生成论文级科研图（46 秒）</sub>
-</p>
-
 </div>
 
 > **面向科研数据图场景，覆盖柱状与条形、点线与折线、散点、分布、热图、构成与 3D 等数据图；只画基于数据的图表，不画流程图、机制图、示意图等非数据图。**
@@ -30,6 +23,13 @@
 | :---: | :---: | :---: | :---: |
 | 只读盘点字段角色，按数据契约推荐图型 | 物理尺寸、字体、分辨率与投稿硬指标 | 低饱和色卡，取色数量强校验 | 按期刊同时确定几何与标签 |
 | 渲染前过 `validate_input` 硬门 | 多套期刊规则可核对 | 不静默截断、不循环复用 | 支持组图排版与可编辑对象 |
+
+<p align="center">
+  <a href="assets/demo/overview.mp4">
+    <img src="assets/demo/overview-poster.jpg" alt="AI4S-Figure 演示视频" width="72%">
+  </a>
+  <br><sub>▶ 演示视频：说出需求，自动生成论文级科研图（46 秒）</sub>
+</p>
 
 ## 一句话交给 Agent
 
