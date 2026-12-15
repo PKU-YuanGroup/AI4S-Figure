@@ -27,7 +27,9 @@
 <h3 align="center">Demo</h3>
 <p align="center">State your request and get a publication-grade figure automatically (46 s)</p>
 <p align="center">
-  <video controls preload="metadata" width="900" poster="https://raw.githubusercontent.com/PKU-YuanGroup/AI4S-Figure/main/assets/demo/overview-cover.png" src="https://raw.githubusercontent.com/PKU-YuanGroup/AI4S-Figure/main/assets/demo/overview_1080.mp4"></video>
+  <a href="https://raw.githubusercontent.com/PKU-YuanGroup/AI4S-Figure/main/assets/demo/overview_1080.mp4">
+    <img src="https://raw.githubusercontent.com/PKU-YuanGroup/AI4S-Figure/main/assets/demo/overview-cover.png" alt="Demo video cover: AI4S-Figure" width="900">
+  </a>
 </p>
 
 ## One-liner for your Agent
