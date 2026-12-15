@@ -26,7 +26,11 @@
 
 <h3 align="center">项目演示</h3>
 <p align="center">说出需求，自动生成论文级科研图（46 秒）</p>
-https://github.com/user-attachments/assets/2c47d4da-5326-4f08-8951-c6cea75b33c6
+<p align="center">
+  <video src="https://github.com/user-attachments/assets/2c47d4da-5326-4f08-8951-c6cea75b33c6" poster="assets/demo/overview-poster.jpg" controls playsinline>
+    <a href="https://github.com/user-attachments/assets/2c47d4da-5326-4f08-8951-c6cea75b33c6">▶ 演示视频：说出需求，自动生成论文级科研图（46 秒）</a>
+  </video>
+</p>
 
 ## 一句话交给 Agent
 
