@@ -15,6 +15,13 @@
 
 [English](README.en.md) | [简体中文](README.md)
 
+<p align="center">
+  <a href="assets/demo/overview.mp4">
+    <img src="assets/demo/overview-poster.jpg" alt="AI4S-Figure demo video" width="72%">
+  </a>
+  <br><sub>▶ Demo: state your request and get a publication-grade figure automatically (46 s)</sub>
+</p>
+
 </div>
 
 > **Built for research-data charts: bar and bar-strip, point-line and line, scatter, distribution, heatmap, composition and 3D charts. It draws only data-based charts — no flowcharts, mechanism diagrams, or schematic illustrations.**

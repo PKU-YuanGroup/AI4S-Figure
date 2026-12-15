@@ -17,6 +17,14 @@ output/
 !assets/**/*.png
 !assets/**/*.jpg
 
+# 演示视频（仅入库 assets/demo/ 下视频，本地临时视频忽略）
+*.mp4
+*.webm
+*.gif
+!assets/**/*.mp4
+!assets/**/*.webm
+!assets/**/*.gif
+
 # 系统
 .DS_Store
 Thumbs.db

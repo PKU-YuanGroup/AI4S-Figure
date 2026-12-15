@@ -19,5 +19,8 @@
 python templates/<name>.py --output assets/chart-atlas/<name>
 ```
 
+## demo/
+项目整体演示视频（`overview.mp4`，46 秒），封面为 `overview-poster.jpg`。README 中以封面图链接到仓库内视频，点击即可在线播放。
+
 ## gallery/
 论文风格成品案例，用于风格对齐展示（待补，按需添加）。

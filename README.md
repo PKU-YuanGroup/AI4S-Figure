@@ -15,6 +15,13 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
+<p align="center">
+  <a href="assets/demo/overview.mp4">
+    <img src="assets/demo/overview-poster.jpg" alt="AI4S-Figure 演示视频" width="72%">
+  </a>
+  <br><sub>▶ 演示视频：说出需求，自动生成论文级科研图（46 秒）</sub>
+</p>
+
 </div>
 
 > **面向科研数据图场景，覆盖柱状与条形、点线与折线、散点、分布、热图、构成与 3D 等数据图；只画基于数据的图表，不画流程图、机制图、示意图等非数据图。**
