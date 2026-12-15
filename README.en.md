@@ -27,9 +27,9 @@
 <h3 align="center">Demo</h3>
 <p align="center">State your request and get a publication-grade figure automatically (46 s)</p>
 <p align="center">
-  <a href="assets/demo/overview.mp4">
-    <img src="assets/demo/overview-poster.jpg" alt="AI4S-Figure demo video" width="72%">
-  </a>
+  <video src="https://github.com/user-attachments/assets/05e9f6e7-18c6-4331-a8f9-6063fb3ce611" poster="assets/demo/overview-poster.jpg" controls playsinline>
+    <a href="https://github.com/user-attachments/assets/05e9f6e7-18c6-4331-a8f9-6063fb3ce611">▶ Demo: state your request and get a publication-grade figure automatically (46 s)</a>
+  </video>
 </p>
 
 ## One-liner for your Agent

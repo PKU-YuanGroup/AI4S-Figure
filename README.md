@@ -27,9 +27,9 @@
 <h3 align="center">项目演示</h3>
 <p align="center">说出需求，自动生成论文级科研图（46 秒）</p>
 <p align="center">
-  <a href="assets/demo/overview.mp4">
-    <img src="assets/demo/overview-poster.jpg" alt="AI4S-Figure 演示视频" width="72%">
-  </a>
+  <video src="https://github.com/user-attachments/assets/05e9f6e7-18c6-4331-a8f9-6063fb3ce611" poster="assets/demo/overview-poster.jpg" controls playsinline>
+    <a href="https://github.com/user-attachments/assets/05e9f6e7-18c6-4331-a8f9-6063fb3ce611">▶ 演示视频：说出需求，自动生成论文级科研图（46 秒）</a>
+  </video>
 </p>
 
 ## 一句话交给 Agent
