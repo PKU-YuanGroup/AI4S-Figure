@@ -27,10 +27,11 @@
 <h3 align="center">Demo</h3>
 <p align="center">State your request and get a publication-grade figure automatically (46 s)</p>
 <p align="center">
-  <video src="https://github.com/user-attachments/assets/05e9f6e7-18c6-4331-a8f9-6063fb3ce611" poster="assets/demo/overview-poster.jpg" controls playsinline>
-    <a href="https://github.com/user-attachments/assets/05e9f6e7-18c6-4331-a8f9-6063fb3ce611">▶ Demo: state your request and get a publication-grade figure automatically (46 s)</a>
-  </video>
+  <a href="https://zemax64.github.io/ai4s-figure-site/">
+    <img src="assets/demo/overview-poster.jpg" alt="Demo: state your request and get a publication-grade figure automatically (46 s)" width="640">
+  </a>
 </p>
+<p align="center"><a href="https://zemax64.github.io/ai4s-figure-site/">▶ Watch the demo (46 s)</a></p>
 
 ## One-liner for your Agent
 
