@@ -24,11 +24,12 @@
 | 只读盘点字段角色，按数据契约推荐图型 | 物理尺寸、字体、分辨率与投稿硬指标 | 低饱和色卡，取色数量强校验 | 按期刊同时确定几何与标签 |
 | 渲染前过 `validate_input` 硬门 | 多套期刊规则可核对 | 不静默截断、不循环复用 | 支持组图排版与可编辑对象 |
 
+<h3 align="center">项目演示</h3>
+<p align="center">说出需求，自动生成论文级科研图（46 秒）</p>
 <p align="center">
   <a href="assets/demo/overview.mp4">
     <img src="assets/demo/overview-poster.jpg" alt="AI4S-Figure 演示视频" width="72%">
   </a>
-  <br><sub>▶ 演示视频：说出需求，自动生成论文级科研图（46 秒）</sub>
 </p>
 
 ## 一句话交给 Agent

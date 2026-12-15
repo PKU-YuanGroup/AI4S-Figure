@@ -24,11 +24,12 @@
 | Reads field roles from the data role contract to recommend a chart type | Physical size, font, resolution and submission hard requirements | Low-saturation palettes with strict color-count validation | Geometry and labels set jointly for the journal |
 | Passes the `validate_input` gate before rendering | Multiple journal rules can be checked against | Never silently reuse or cycle through colors | Grouped layouts and editable objects supported |
 
+<h3 align="center">Demo</h3>
+<p align="center">State your request and get a publication-grade figure automatically (46 s)</p>
 <p align="center">
   <a href="assets/demo/overview.mp4">
     <img src="assets/demo/overview-poster.jpg" alt="AI4S-Figure demo video" width="72%">
   </a>
-  <br><sub>▶ Demo: state your request and get a publication-grade figure automatically (46 s)</sub>
 </p>
 
 ## One-liner for your Agent
