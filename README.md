@@ -26,8 +26,13 @@
 
 <h3 align="center">项目演示</h3>
 <p align="center">说出需求，自动生成论文级科研图（46 秒）</p>
+<p align="center">
+  <a href="https://zemax64.github.io/ai4s-figure-site/">
+    <img src="assets/demo/overview-poster.jpg" alt="演示视频：说出需求，自动生成论文级科研图（46 秒）" width="900">
+  </a>
+</p>
 
-https://github.com/user-attachments/assets/2c47d4da-5326-4f08-8951-c6cea75b33c6
+https://github.com/user-attachments/assets/fb48fa1c-cdcd-44f5-a487-212a755e55f6
 
 ## 一句话交给 Agent
 
