@@ -1,4 +1,4 @@
-"""Self-contained dual-axis bar-line chart case (yuankong-plot).
+"""Self-contained dual-axis bar-line chart case (AI4S-figure).
 
 Data provenance: Origin template issue 019; Book1 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

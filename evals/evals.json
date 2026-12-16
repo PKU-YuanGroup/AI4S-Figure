@@ -1,5 +1,5 @@
 {
-  "skill_name": "yuankong-plot",
+  "skill_name": "ai4s-figure",
   "description": "验证三方 Agent 调用本 Skill 时是否遵守数据/图形代码/模板/导出四项原则。这些用例是发布前的行为验收标准，修改 Skill 后应重新核对。",
   "evals": [
     {

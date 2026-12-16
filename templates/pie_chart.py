@@ -1,4 +1,4 @@
-"""自包含案例：15 类别 3D 饼图（调用 yuankong-plot skill 模块）。
+"""自包含案例：15 类别 3D 饼图（调用 AI4S-figure skill 模块）。
 
 复刻带厚度的椭圆透视饼图：
 - 字体/回退：journal_formats.apply_rc_params；

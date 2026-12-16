@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Self-contained case: multi-factor grouped bar chart (yuankong-plot skill).
+"""Self-contained case: multi-factor grouped bar chart (AI4S-figure skill).
 
 Four genes x three treatments, no error bars and no significance letters.
 All skill modules are reused instead of hand-written rcParams / colors:

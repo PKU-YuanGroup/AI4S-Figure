@@ -1,4 +1,4 @@
-"""Self-contained grouped bar with error bars case (yuankong-plot).
+"""Self-contained grouped bar with error bars case (AI4S-figure).
 
 Data provenance: Origin template issue 015; Book1 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

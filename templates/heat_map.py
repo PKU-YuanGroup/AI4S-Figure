@@ -1,4 +1,4 @@
-"""Self-contained heat map case (yuankong-plot).
+"""Self-contained heat map case (AI4S-figure).
 
 Data provenance: Origin template issue 014; Book387 / Corr. Coeff..
 Data are embedded from the source Book, not digitized from the image.

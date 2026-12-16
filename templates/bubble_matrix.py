@@ -1,4 +1,4 @@
-"""Self-contained bubble matrix case (yuankong-plot).
+"""Self-contained bubble matrix case (AI4S-figure).
 
 Data provenance: Origin template issue 013; Book547A / MatrixBubble.
 Data are embedded from the source Book, not digitized from the image.

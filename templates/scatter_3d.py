@@ -1,4 +1,4 @@
-"""Self-contained 3D bubble scatter case (yuankong-plot).
+"""Self-contained 3D bubble scatter case (AI4S-figure).
 
 Data provenance: Origin template issue 023; Book1 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

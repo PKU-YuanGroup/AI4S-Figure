@@ -1,10 +1,10 @@
 interface:
-  display_name: "Yuankong Plot"
+  display_name: "AI4S-figure"
   short_description: "Create reproducible, editable, publication-ready scientific figures with Python/Matplotlib"
-  default_prompt: "Use $yuankong-plot to create a reproducible, editable scientific figure from these data with Python, following the data / figure-code / template / export principles."
+  default_prompt: "Use $ai4s-figure to create a reproducible, editable scientific figure from these data with Python, following the data / figure-code / template / export principles."
 
 invocation:
-  skill: yuankong-plot
+  skill: ai4s-figure
   entry: SKILL.md
   rules_dir: static
   templates_dir: templates

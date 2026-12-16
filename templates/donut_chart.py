@@ -1,4 +1,4 @@
-"""Self-contained chipped multi-ring doughnut case (yuankong-plot).
+"""Self-contained chipped multi-ring doughnut case (AI4S-figure).
 
 Data provenance: Origin template issue 034; Book10 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

@@ -1,4 +1,4 @@
-"""Self-contained ridgeline chart case (yuankong-plot).
+"""Self-contained ridgeline chart case (AI4S-figure).
 
 Data provenance: Origin template issue 012; Book153 / US Mean Temperature.
 Data are embedded from the source Book, not digitized from the image.

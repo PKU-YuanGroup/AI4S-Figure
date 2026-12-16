@@ -1,4 +1,4 @@
-"""Self-contained heatmap case 02 (yuankong-plot).
+"""Self-contained heatmap case 02 (AI4S-figure).
 
 Data provenance: values marked as printed numbers were transcribed from the
 reference image; all other values were approximately digitized from cell colours

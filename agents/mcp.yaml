@@ -1,6 +1,6 @@
 # MCP (Model Context Protocol) 接入声明
 # 供支持 MCP 的三方 Agent 平台读取，描述 Skill 的能力与约束。
-name: yuankong-plot
+name: ai4s-figure
 version: "0.1.0"
 description: >
   Python 原生科研绘图。基于 Matplotlib 交付可复现代码、可编辑 Figure 与

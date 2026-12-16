@@ -1,4 +1,4 @@
-"""Self-contained point-density scatter case (yuankong-plot).
+"""Self-contained point-density scatter case (AI4S-figure).
 
 Data provenance: Origin template issue 011; Book1 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

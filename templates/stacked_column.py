@@ -1,4 +1,4 @@
-"""Self-contained signed stacked column chart case (yuankong-plot).
+"""Self-contained signed stacked column chart case (AI4S-figure).
 
 Data provenance: Origin template issue 020; Book1 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

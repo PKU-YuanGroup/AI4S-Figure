@@ -1,4 +1,4 @@
-"""Self-contained dumbbell lollipop chart case (yuankong-plot).
+"""Self-contained dumbbell lollipop chart case (AI4S-figure).
 
 Data provenance: Origin template issue 031; Book21 / Data (2009 and 2019 for displayed countries).
 Data are embedded from the source Book, not digitized from the image.

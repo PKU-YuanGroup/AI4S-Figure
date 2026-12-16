@@ -1,4 +1,4 @@
-"""Self-contained scatter with fitted line and bands case (yuankong-plot).
+"""Self-contained scatter with fitted line and bands case (AI4S-figure).
 
 Data provenance: Origin template issue 022; Book1 / Sheet1 and FitLinearCurve1.
 Data are embedded from the source Book, not digitized from the image.

@@ -6,7 +6,7 @@
 
 **Data-driven · Contract-validated · Journal-ready export**
 
-![Figure](https://img.shields.io/badge/ai4science--figure-Available-2ea44f?style=flat-square)
+![Figure](https://img.shields.io/badge/ai4s--figure-Available-2ea44f?style=flat-square)
 ![Agent](https://img.shields.io/badge/Codex%20%7C%20Claude%20Code-Agent--Ready-7c3aed?style=flat-square)
 ![Python](https://img.shields.io/badge/Python%203.10%2B%20%7C%20Matplotlib-3776AB?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)
@@ -34,12 +34,12 @@ https://github.com/user-attachments/assets/ccbdce13-f5d2-4a18-82f5-eecf690dc7da
 > [!TIP]
 > Send this line to Codex, Claude Code, or another Skill-capable Agent:
 >
-> 「Install the ai4science-figure Skill from https://github.com/PKU-YuanGroup/AI4S-Figure/, follow SKILL.md to profile my data and pick a suitable chart type, and produce reproducible Python scripts and publication-grade figures.」
+> 「Install the AI4S-figure Skill from https://github.com/PKU-YuanGroup/AI4S-Figure/, follow SKILL.md to profile my data and pick a suitable chart type, and produce reproducible Python scripts and publication-grade figures.」
 
 Or add the Skill from the command line:
 
 ```sh
-npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4science-figure
+npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4s-figure
 ```
 
 | 🔌 One-line onboarding | 📦 Ready out of the box | 📊 Real data charts | ✅ Contract guardrail |
@@ -108,7 +108,7 @@ Built-in hard requirements for 12 major journals / publishers: set physical size
 
 Send the one-liner above to Codex, Claude Code, or another Skill-capable Agent. The Agent will:
 
-1. Add the `ai4science-figure` Skill;
+1. Add the `ai4s-figure` Skill;
 2. Prepare Python and plotting dependencies (Matplotlib, NumPy, pandas, openpyxl);
 3. Profile your data and select a chart type against the data contract;
 4. Generate reproducible scripts, editable objects and high-quality finished figures.
@@ -120,7 +120,7 @@ This Skill performs **local plotting**; data never leaves your machine, and no A
 Run in your research project directory:
 
 ```sh
-npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4science-figure
+npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4s-figure
 ```
 
 [Skills CLI](https://github.com/vercel-labs/skills) requires Node.js 22.20 or newer; this step adds only the Agent operation guide, and plotting dependencies are installed separately. This repository is private; before installing, configure GitHub credentials with access (such as an already logged-in Git credential or `GITHUB_TOKEN`).

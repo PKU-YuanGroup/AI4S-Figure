@@ -1,4 +1,4 @@
-"""自包含案例：箱线散点图（Box-and-whisker Plot，调用 yuankong-plot 模块）。
+"""自包含案例：箱线散点图（Box-and-whisker Plot，调用 AI4S-figure 模块）。
 
 复现论文插图模板 053 期的箱线散点图：六个分类变量的五数概括箱体
 （最小值、Q1、中位数、Q3、最大值）叠加横向抖动的空心散点，箱内以

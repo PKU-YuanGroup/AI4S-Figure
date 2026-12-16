@@ -1,4 +1,4 @@
-"""Self-contained polar wind vector chart case (yuankong-plot).
+"""Self-contained polar wind vector chart case (AI4S-figure).
 
 Data provenance: Origin template issue 024; Book564 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

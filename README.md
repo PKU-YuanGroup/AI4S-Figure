@@ -6,7 +6,7 @@
 
 **数据驱动 · 契约校验 · 期刊级导出**
 
-![Figure](https://img.shields.io/badge/ai4science--figure-Available-2ea44f?style=flat-square)
+![Figure](https://img.shields.io/badge/ai4s--figure-Available-2ea44f?style=flat-square)
 ![Agent](https://img.shields.io/badge/Codex%20%7C%20Claude%20Code-Agent--Ready-7c3aed?style=flat-square)
 ![Python](https://img.shields.io/badge/Python%203.10%2B%20%7C%20Matplotlib-3776AB?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)
@@ -34,12 +34,12 @@ https://github.com/user-attachments/assets/ccbdce13-f5d2-4a18-82f5-eecf690dc7da
 > [!TIP]
 > 把这句话发给 Codex、Claude Code 或其他支持 Skill 的 Agent：
 >
-> 「请从 https://github.com/PKU-YuanGroup/AI4S-Figure/ 安装 ai4science-figure Skill，按照 SKILL.md 盘点我的数据并选择合适图型，生成可复现的 Python 脚本和论文级图件。」
+> 「请从 https://github.com/PKU-YuanGroup/AI4S-Figure/ 安装 AI4S-figure Skill，按照 SKILL.md 盘点我的数据并选择合适图型，生成可复现的 Python 脚本和论文级图件。」
 
 也可以从命令行添加 Skill：
 
 ```sh
-npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4science-figure
+npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4s-figure
 ```
 
 | 🔌 一句话接入 | 📦 开箱即用 | 📊 真实数据图 | ✅ 契约守门 |
@@ -108,7 +108,7 @@ npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4science-figure
 
 把前面的一句话发给 Codex、Claude Code 或其他支持 Skill 的 Agent。Agent 会：
 
-1. 添加 `ai4science-figure` Skill；
+1. 添加 `ai4s-figure` Skill；
 2. 准备 Python 与绘图依赖（Matplotlib、NumPy、pandas、openpyxl）；
 3. 按数据契约盘点数据并选择图型；
 4. 生成可复现脚本、可编辑对象与高质量成品。
@@ -120,7 +120,7 @@ npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4science-figure
 在科研项目目录中运行：
 
 ```sh
-npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4science-figure
+npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4s-figure
 ```
 
 [Skills CLI](https://github.com/vercel-labs/skills) 需要 Node.js 22.20 或更新版本；这一步只添加 Agent 操作指南，绘图依赖需单独安装。该仓库为私有仓库，安装前需在环境中配置具备访问权限的 GitHub 凭据（如已登录的 Git 凭据或 `GITHUB_TOKEN`）。

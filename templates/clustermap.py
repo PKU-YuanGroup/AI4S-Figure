@@ -1,4 +1,4 @@
-"""Self-contained clustered correlation heatmap with full analysis pipeline (yuankong-plot).
+"""Self-contained clustered correlation heatmap with full analysis pipeline (AI4S-figure).
 
 Full workflow:
   Layer 1 (raw input): wide feature table, rows = observations, cols = numeric features

@@ -1,4 +1,4 @@
-"""自包含案例：12 样本 8 类别的 100% 堆叠柱状图（调用 yuankong-plot 模块）。
+"""自包含案例：12 样本 8 类别的 100% 堆叠柱状图（调用 AI4S-figure 模块）。
 
 复刻 GraphPad Prism 风格的相对丰度堆叠柱：
 - 字体/回退：journal_formats.apply_rc_params；

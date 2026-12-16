@@ -1,4 +1,4 @@
-"""Self-contained hierarchical edge bundling case (yuankong-plot).
+"""Self-contained hierarchical edge bundling case (AI4S-figure).
 
 Data provenance: Origin template issue 003; Book207 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.
