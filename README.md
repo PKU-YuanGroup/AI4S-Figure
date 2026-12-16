@@ -25,7 +25,6 @@
 | 渲染前过 `validate_input` 硬门 | 多套期刊规则可核对 | 不静默截断、不循环复用 | 支持组图排版与可编辑对象 |
 
 <h3 align="center">项目演示</h3>
-<p align="center">说出需求，自动生成论文级科研图（46 秒）</p>
 
 https://github.com/user-attachments/assets/ccbdce13-f5d2-4a18-82f5-eecf690dc7da
 
