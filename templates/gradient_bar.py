@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Self-contained case: vertical-gradient grouped bar chart (AI4S-figure).
+"""Self-contained case: vertical-gradient grouped bar chart (AI4S-Figure).
 
 Reproduces a grouped column plot of India / Pakistan GDP across four years. Every bar is filled with a smooth vertical gradient (deep color at
 the base, pale color at the top), which plain ``ax.bar`` cannot do; each bar is

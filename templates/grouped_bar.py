@@ -54,7 +54,7 @@ def _scripts_dir(script_dir: Path) -> Path:
         ).is_file():
             return candidate
     raise ModuleNotFoundError(
-        "Cannot locate AI4S-figure scripts directory; check manifest.skill_root"
+        "Cannot locate AI4S-Figure scripts directory; check manifest.skill_root"
     )
 
 

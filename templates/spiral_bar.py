@@ -1,4 +1,4 @@
-"""Self-contained spiral bar chart case (AI4S-figure).
+"""Self-contained spiral bar chart case (AI4S-Figure).
 
 Data provenance: Origin template issue 004; Book674 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

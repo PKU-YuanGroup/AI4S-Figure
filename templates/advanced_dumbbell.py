@@ -1,4 +1,4 @@
-"""Self-contained advanced dumbbell chart case (AI4S-figure).
+"""Self-contained advanced dumbbell chart case (AI4S-Figure).
 
 Data structure (wide table, one row per category; row order = Y-axis order)
 ---------------------------------------------------------------------------

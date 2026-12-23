@@ -1,4 +1,4 @@
-"""Self-contained stacked-bar map case (AI4S-figure).
+"""Self-contained stacked-bar map case (AI4S-Figure).
 
 Data provenance: Origin template issue 027; Map1A / EU1 and Book266 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

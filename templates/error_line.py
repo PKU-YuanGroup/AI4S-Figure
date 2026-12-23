@@ -1,4 +1,4 @@
-"""Self-contained error-band line chart case (AI4S-figure).
+"""Self-contained error-band line chart case (AI4S-Figure).
 
 Data provenance: Origin template issue 021; Book1 / Sheet1 and FitLinearCurve1.
 Data are embedded from the source Book, not digitized from the image.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>期刊投稿图片要求 · AI4S Figure</title>
+<title>期刊投稿图片要求 · AI4S-Figure</title>
 <meta name="description" content="Nature、Science、Cell、PNAS、IEEE、Elsevier、Springer、Wiley、PLOS、Frontiers、MDPI、ACS 投稿图片要求：栏宽、最大高度、分辨率、字体、格式与像素换算。" />
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" />
 <style>
@@ -212,7 +212,7 @@
       <span class="logo" aria-hidden="true">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16M8 16l3-5 3 3 4-7"/></svg>
       </span>
-      AI4S Figure<small>期刊投稿图片要求</small>
+      AI4S-Figure<small>期刊投稿图片要求</small>
     </a>
     <div class="jselect" id="jselect">
       <button id="jbtn" aria-haspopup="true" aria-expanded="false">
@@ -235,7 +235,7 @@
           <span class="logo" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16M8 16l3-5 3 3 4-7"/></svg>
           </span>
-          AI4S Figure
+          AI4S-Figure
         </div>
         <p>科研论文投稿图片要求速查，按各期刊官方作者指南逐条核对，像素替你算好。</p>
       </div>
@@ -2229,7 +2229,7 @@ function webcard(j){
 function render(key){
   const j=JOURNALS[key];
   if(!j){ location.hash="#/nature"; return; }
-  document.title=`${j.name} 投稿图片要求 · AI4S Figure`;
+  document.title=`${j.name} 投稿图片要求 · AI4S-Figure`;
   document.querySelector('meta[name="description"]').content=`${j.name} 投稿图片要求：栏宽、最大高度、分辨率、字体、格式与像素换算。`;
   document.getElementById("jbtn-name").textContent=j.name;
 

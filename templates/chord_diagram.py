@@ -1,4 +1,4 @@
-"""Self-contained chord diagram case (AI4S-figure).
+"""Self-contained chord diagram case (AI4S-Figure).
 
 Data provenance: Origin template issue 005; Book218 / Direction of Trade Statistics.
 Data are embedded from the source Book, not digitized from the image.

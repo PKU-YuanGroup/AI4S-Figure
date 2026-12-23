@@ -3,7 +3,7 @@ name: ai4s-figure
 description: 用 Python 创建和修改科研图表，交付可复现代码、可编辑 Matplotlib 对象及高质量导出。Use when the user explicitly requests Python, Matplotlib, seaborn, Python plotting code, or editable Python figures.
 ---
 
-# AI4S-figure 科研绘图
+# AI4S-Figure 科研绘图
 
 本 Skill 用于 Python 原生科研绘图，基于 Matplotlib 交付可复现代码、可编辑对象与高质量导出。
 

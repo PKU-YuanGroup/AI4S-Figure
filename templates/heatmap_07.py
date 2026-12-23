@@ -1,4 +1,4 @@
-"""Self-contained heatmap case 07 (AI4S-figure).
+"""Self-contained heatmap case 07 (AI4S-Figure).
 
 Data provenance: values marked as printed numbers were transcribed from the
 reference image; all other values were approximately digitized from cell colours

@@ -34,7 +34,7 @@ https://github.com/user-attachments/assets/ccbdce13-f5d2-4a18-82f5-eecf690dc7da
 > [!TIP]
 > Send this line to Codex, Claude Code, or another Skill-capable Agent:
 >
-> 「Install the AI4S-figure Skill from https://github.com/PKU-YuanGroup/AI4S-Figure/, follow SKILL.md to profile my data and pick a suitable chart type, and produce reproducible Python scripts and publication-grade figures.」
+> 「Install the AI4S-Figure Skill from https://github.com/PKU-YuanGroup/AI4S-Figure/, follow SKILL.md to profile my data and pick a suitable chart type, and produce reproducible Python scripts and publication-grade figures.」
 
 Or add the Skill from the command line:
 
@@ -123,7 +123,7 @@ Run in your research project directory:
 npx skills add PKU-YuanGroup/AI4S-Figure --skill ai4s-figure
 ```
 
-[Skills CLI](https://github.com/vercel-labs/skills) requires Node.js 22.20 or newer; this step adds only the Agent operation guide, and plotting dependencies are installed separately. This repository is private; before installing, configure GitHub credentials with access (such as an already logged-in Git credential or `GITHUB_TOKEN`).
+[Skills CLI](https://github.com/vercel-labs/skills) requires Node.js 22.20 or newer; this step adds only the Agent operation guide, and plotting dependencies are installed separately.
 
 Use uv to manage the environment (recommended):
 

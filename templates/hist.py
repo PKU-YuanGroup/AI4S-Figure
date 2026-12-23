@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Self-contained case: vertical-gradient frequency histogram (AI4S-figure).
+"""Self-contained case: vertical-gradient frequency histogram (AI4S-Figure).
 
 Reproduces a particle diameter distribution histogram with smooth vertical
 gradient fill (pale yellow-green at bar base, sky blue at bar top). No fitted

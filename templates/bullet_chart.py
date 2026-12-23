@@ -1,4 +1,4 @@
-"""Self-contained bullet chart case (AI4S-figure).
+"""Self-contained bullet chart case (AI4S-Figure).
 
 Data provenance: Origin template issue 010; Book354 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

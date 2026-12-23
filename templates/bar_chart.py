@@ -1,4 +1,4 @@
-"""自包含案例：四样本浅蓝渐变柱状图（调用 AI4S-figure skill 模块）。
+"""自包含案例：四样本浅蓝渐变柱状图（调用 AI4S-Figure skill 模块）。
 
 演示如何不手写 rcParams、像素级坐标和未登记色值，全程调用 skill：
 - 字体/回退：journal_formats.apply_rc_params；

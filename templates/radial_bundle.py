@@ -1,4 +1,4 @@
-"""Self-contained radial edge bundling with bubbles case (AI4S-figure).
+"""Self-contained radial edge bundling with bubbles case (AI4S-Figure).
 
 Data provenance: Origin template issue 007; Book304 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

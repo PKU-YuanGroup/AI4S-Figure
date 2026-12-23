@@ -22,7 +22,7 @@ ROLE_MAP_NAME = "role_map.json"
 
 
 def skill_root() -> Path:
-    """返回 AI4S-figure 根目录。"""
+    """返回 AI4S-Figure 根目录。"""
 
     return Path(__file__).resolve().parent.parent
 

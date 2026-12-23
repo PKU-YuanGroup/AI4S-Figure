@@ -1,4 +1,4 @@
-"""Self-contained overlaid area chart case (AI4S-figure).
+"""Self-contained overlaid area chart case (AI4S-Figure).
 
 Data provenance: Origin template issue 035; Book1 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

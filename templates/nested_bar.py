@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Self-contained case: nested bar chart with error bars (AI4S-figure skill).
+"""Self-contained case: nested bar chart with error bars (AI4S-Figure skill).
 
 Three samples, each with three concentric bars of decreasing width for
 532 nm / 800 nm / 1064 nm, plus SD error bars and significance letters

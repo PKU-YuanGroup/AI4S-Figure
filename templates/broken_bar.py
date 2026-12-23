@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Self-contained broken-axis diverging bar chart (AI4S-figure).
+"""Self-contained broken-axis diverging bar chart (AI4S-Figure).
 
 Chart type
 ----------

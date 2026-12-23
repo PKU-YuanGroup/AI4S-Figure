@@ -1,4 +1,4 @@
-"""Self-contained projected 3D colour-mapped surface case (AI4S-figure).
+"""Self-contained projected 3D colour-mapped surface case (AI4S-Figure).
 
 Data provenance: Origin template issue 033; Book1 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

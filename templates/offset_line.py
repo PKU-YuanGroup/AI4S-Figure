@@ -1,4 +1,4 @@
-"""Self-contained stacked offset-line chart case (AI4S-figure).
+"""Self-contained stacked offset-line chart case (AI4S-Figure).
 
 Data provenance: Origin template issue 028; Book404 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.

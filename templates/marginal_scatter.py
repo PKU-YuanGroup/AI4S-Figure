@@ -1,4 +1,4 @@
-"""Self-contained marginal distribution scatter case (AI4S-figure).
+"""Self-contained marginal distribution scatter case (AI4S-Figure).
 
 Data provenance: Origin template issue 009; Book10 / automobile.
 Data are embedded from the source Book, not digitized from the image.

@@ -1,4 +1,4 @@
-"""自包含案例：四条归一化衰减曲线（调用 AI4S-figure skill 模块）。
+"""自包含案例：四条归一化衰减曲线（调用 AI4S-Figure skill 模块）。
 
 演示如何不手写 rc_context 字体、ListedColormap 和 PNG 导出，全程调用 skill：
 - 字体/回退/字号：journal_formats.apply_rc_params；

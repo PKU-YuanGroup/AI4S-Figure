@@ -1,4 +1,4 @@
-"""Self-contained colormap sunburst chart case (AI4S-figure).
+"""Self-contained colormap sunburst chart case (AI4S-Figure).
 
 Data provenance: Origin template issue 030; Book621 / Sheet1.
 Data are embedded from the source Book, not digitized from the image.
